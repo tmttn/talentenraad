@@ -109,7 +109,7 @@ docker compose cp "app:/data/$f" .
 docker compose exec -T app rm "/data/$f"
 ```
 
-Kopieer het bestand daarna buiten de server (`scp`). Een alternatief is de optie Back-ups bij Hetzner (+20% van de serverprijs, dagelijkse snapshots van de hele server) die Tom in de Cloud Console kan aanzetten.
+Kopieer het bestand daarna buiten de server (`scp`). Een back-up vóór handmatig ingrijpen in de database blijft op de server in `/opt/talentenraad/backups/` (map 700, bestanden 600; bevat persoonsgegevens, dus opruimen als ze niet meer nodig is), bv. `backup-2026-11-30-voor-wissen-testactie.db` van vóór het wissen van de testbestellingen. Een alternatief is de optie Back-ups bij Hetzner (+20% van de serverprijs, dagelijkse snapshots van de hele server) die Tom in de Cloud Console kan aanzetten.
 
 ## IPv6 en client-IP's
 
