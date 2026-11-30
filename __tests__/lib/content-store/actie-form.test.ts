@@ -9,7 +9,7 @@ import {
 } from '@lib/content-store/actie-form';
 import {parseEntryForm, serializeEntry} from '@lib/content-store/serialize';
 
-const voorbeeld = path.resolve('content/acties/pizzaverkoop-2027/index.md');
+const voorbeeld = path.resolve('__tests__/fixtures/actie-voorbeeld.md');
 const rij = (overrides: Partial<ProductRij>): ProductRij => ({
   id: '', naam: '', info: '', prijs: '', voorraad: '', maxPerBestelling: '', opties: [], ...overrides,
 });
@@ -19,7 +19,6 @@ const parseText = (text: string) => matter(text, {engines: {yaml: {parse: source
 describe('actie form round-trip', () => {
   it('turns the example into form values and back into the same sale', () => {
     const {data, body} = readMarkdownFile(voorbeeld);
-    // The example is real content that editors change: take its draft flag as it is, never assume it
     const values = {
       titel: String(data.titel), samenvatting: String(data.samenvatting), inhoud: body, concept: data.concept === true ? 'on' : '', ...actieFormWaarden(data),
     };

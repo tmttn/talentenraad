@@ -1,5 +1,5 @@
 ---
-titel: Pizzaverkoop [TEST]
+titel: Pizzaverkoop
 samenvatting: >-
   Bestel je pizza's en haal ze warm op aan school. De opbrengst gaat naar
   activiteiten voor alle kinderen.
@@ -12,8 +12,8 @@ betalen:
     - cash
   binnenDagen: 5
   rekening:
-    iban: BE71 0961 2345 6769
-    begunstigde: Tom Metten
+    iban: BE68 5390 0754 7034
+    begunstigde: Talentenraad Beverst
 afhalen:
   - id: donderdag
     datum: '2027-02-25'
