@@ -6,15 +6,17 @@ locatie: Beversheem
 categorie: feest
 samenvatting: >-
   Vrijdag 18 december: om 13 uur het kerstoptreden van de lagere school,
-  aansluitend tot 18 uur de Kerstinstuif van de Talentenraad. Iedereen is
-  welkom!
+  aansluitend tot 18 uur de Kerstinstuif: een drankje en een babbel voor de
+  ouders.
 programma:
   - uur: '12:30'
     titel: Deuren open
     info: Inkom via zaal Beversheem
   - uur: '13:00'
     titel: Kerstoptreden lager
-    info: Inkom € 2,00 · aansluitend Kerstinstuif tot 18:00, gratis toegang
+    info: >-
+      Inkom € 2,00 · aansluitend Kerstinstuif voor de ouders tot 18:00, gratis
+      toegang
 aliassen: []
 ---
 ## Kerstoptreden lager
@@ -28,7 +30,9 @@ aliassen: []
 
 Aansluitend op het optreden, tot 18 uur.
 
-- Leuke sfeer: gezellig samenzijn met een hapje en een drankje
+De Kerstinstuif is er vooral voor jullie, de ouders. Blijf na het optreden nog even hangen, klink samen op het einde van het jaar en maak een babbel met andere ouders. Grootouders, familie en vrienden zijn natuurlijk ook welkom.
+
+- Gezellig samenzijn met een hapje en een drankje
 - Vrolijke Vlaamse kermis
 - Gratis toegang
 
