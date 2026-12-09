@@ -31,7 +31,7 @@ describe('Contact page', () => {
     expectInOrder(container, [
       'Hero titel contact', 'Hero ondertitel contact',
       'Liever mailen?', 'info@voorbeeld.test',
-      'Of spreek ons aan op school', 'Voorbeeldstraat 1, 1000 Voorbeeldstad',
+      'Of spreek ons aan op school', 'aanspreken aan de schoolpoort', 'Voorbeeldstraat 1, 1000 Voorbeeldstad',
       'Wil je lid worden? Zo werkt het',
       'FORMULIER Formulier titel',
     ]);

@@ -22,4 +22,6 @@ leden:
   titel: Onze leden
   tekst: Naast het bestuur zit er een enthousiaste groep ouders in de Talentenraad.
 ---
-We vormen de brug tussen ouders en school. We organiseren activiteiten die de schoolgemeenschap samenbrengen, en steunen projecten die alle kinderen ten goede komen.
+We vormen de brug tussen ouders en school, en willen een klankbord en spreekbuis zijn voor alle ouders. We organiseren activiteiten die de schoolgemeenschap samenbrengen, en steunen projecten die alle kinderen ten goede komen.
+
+Samen Talentenhuis, samen Talentenraad!
