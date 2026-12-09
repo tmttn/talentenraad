@@ -27,6 +27,8 @@ export default async function Page({searchParams}: Readonly<PageProperties>) {
   const {onderwerp} = await searchParams;
   const defaultSubject = typeof onderwerp === 'string' && isValidSubject(onderwerp) ? onderwerp : undefined;
   const {footer} = content.getSite();
+  // Let a long address wrap before the @ on a phone, rather than somewhere in the domain
+  const [mailLocal, ...mailDomain] = footer.email.split('@');
 
   return (
     <PageWithAnnouncements>
@@ -43,12 +45,13 @@ export default async function Page({searchParams}: Readonly<PageProperties>) {
               <SpeechBubble tone='orange' tail='bottom' size='md'>
                 <div className='flex flex-col gap-2'>
                   <h2 className={bubbleTitle}>Liever mailen?</h2>
-                  <a href={`mailto:${footer.email}`} className='self-start text-[17px] font-bold text-black underline underline-offset-2 break-words'>{footer.email}</a>
+                  <a href={`mailto:${footer.email}`} className='self-start text-[17px] font-bold text-black underline underline-offset-2 wrap-anywhere'>{mailLocal}{mailDomain.length > 0 && <><wbr />@{mailDomain.join('@')}</>}</a>
                 </div>
               </SpeechBubble>
               <SpeechBubble tone='green' tail='bottom' size='md'>
                 <div className='flex flex-col gap-2'>
                   <h2 className={bubbleTitle}>Of spreek ons aan op school</h2>
+                  <p className='text-[17px] leading-normal text-black'>Iedereen van de Talentenraad mag je aanspreken aan de schoolpoort.</p>
                   <p className='text-[17px] leading-normal text-black'>
                     Het Talentenhuis
                     <br />
