@@ -83,7 +83,7 @@
     "serwist": "^9.3.0",
     "tailwindcss": "^4.0.8",
     "ts-node": "^10.9.2",
-    "typescript": "^6.0.0-dev",
+    "typescript": "^7.2.0-dev",
     "vite": "^8.3.5",
     "vitest": "^5.0.5"
   },
